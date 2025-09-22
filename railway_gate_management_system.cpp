@@ -1,3 +1,6 @@
+//Project is done on TinkerCad and the Hardware is then done and Arduino IDE is used to input the code into Arduino
+//Since, TinkerCad does not have IR sensor that's why PIR sensor is used as a substitute for it
+
 #include <Servo.h>
 
 #define IR1_PIN 2          // IR sensor 1 digital input pin
@@ -84,3 +87,4 @@ long readUltrasonicDistance() {
   
   return distance;
 }
+
