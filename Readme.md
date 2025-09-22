@@ -2,11 +2,11 @@
 
 This project develops an automated railway gate control system that enhances safety by automatically managing gate closure/opening based on train and vehicle detection. Using an Arduino UNO microcontroller interfaced with IR sensors to detect train approach and departure, an ultrasonic sensor to monitor vehicles stuck on tracks, LEDs for signaling, and a servo motor for gate actuation, the system aims to reduce accidents and improve traffic flow efficiency at railway crossings.
 
-Introduction
+### **Introduction**
 
 Railway level crossings pose ongoing safety challenges worldwide, especially in areas with high vehicle traffic. Manual gate operation can cause accidents if gates do not close on time, or if vehicles become stuck on tracks. Addressing these issues, automation using sensor-based embedded systems provides a safer approach with real-time monitoring and control.
 
-Background and Motivation
+### **Background and Motivation**
 
 In many regions, railway crossing accidents result from delayed gate closures or undetected vehicles on tracks. Automation projects leveraging Arduino and sensors enable low-cost safety enhancements. Past solutions have integrated basic train detection, but few address the problem of vehicles stuck on tracks. This project fills that gap by combining IR and ultrasonic sensing to deliver comprehensive safety control.
 
@@ -83,6 +83,4 @@ The project successfully demonstrated an Arduino-based automated railway gate sy
 6. Arduino Community Forum and Projects on Railway Gate Automation: https://circuitdiagrams.in/automatic-railway-gate-control-system/
 
 https://www.arduino.cc/en/Tutorial/HomePage
-
-
 
