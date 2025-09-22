@@ -80,7 +80,6 @@ The project successfully demonstrated an Arduino-based automated railway gate sy
 3. Infrared Sensor Tutorial: https://circuitdiagrams.in/infrared-sensor/
 4. Ultrasonic Sensor Tutorial: https://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/
 5. R. Smith, et al., "Microcontroller Based Automated Railway Safety Systems," International Journal of Embedded Systems, 2023.
-6. Arduino Community Forum and Projects on Railway Gate Automation: https://circuitdiagrams.in/automatic-railway-gate-control-system/
+6. Arduino Community Forum and Projects on Railway Gate Automation: https://circuitdiagrams.in/automatic-railway-gate-control-system/, https://www.arduino.cc/en/Tutorial/HomePage
 
-https://www.arduino.cc/en/Tutorial/HomePage
 
