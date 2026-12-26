@@ -27,7 +27,7 @@ Sensors connect to Arduino digital pins:
 * IR sensor 1 to Pin 2.
 * IR sensor 2 to Pin 3.
 * Ultrasonic sensor trigger Pin 4, echo Pin 5.
-* LEDs to pins 6, 7, 8, 9 through 220-ohm resistors.
+* LEDs through 220-ohm resistors: red to Pin 6, yellow to Pin 7, green to Pin 8, emergency red to Pin 9.
 * Servo motor signal line to Pin 10.
 
 Power supplied via Arduino 5V pin; sensor grounds connected to Arduino GND. The servo motor operates under power and receives control signals from the microcontroller.
@@ -36,10 +36,13 @@ Power supplied via Arduino 5V pin; sensor grounds connected to Arduino GND. The 
 
 * The Arduino code handles:
 * Monitoring IR sensors for train proximity and passage events.
-* Timing logic for LED signal transitions and gate movement delay.
+* Timing logic for LED signal transitions and gate movement delay, without `delay()`, so every sensor keeps being read at all times.
+* Opening the gate only after the whole train has passed the exit sensor.
 * Continuous ultrasonic sensor polling to detect vehicle presence.
 * Activating emergency red LED if vehicle obstruction persists >8 seconds.
 * Motor control to move gate servo between open (0°) and close (90°) positions.
+
+If your IR modules give LOW when they detect something (most real ones do; the PIR sensors in Tinkercad give HIGH), change `SENSOR_ACTIVE` to `LOW` at the top of the code.
 
 ### **Testing and Evaluation**
 
